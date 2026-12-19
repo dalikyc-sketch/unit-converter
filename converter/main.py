@@ -5,9 +5,11 @@
 import sys
 
 from converter import __version__
+from converter.speed import SPEED_UNITS, convert_speed
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
+    "Скорость": (convert_speed, list(SPEED_UNITS)),
 }
 
 
