@@ -5,9 +5,11 @@
 import sys
 
 from converter import __version__
+from converter.length import LENGTH_UNITS, convert_length
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
+    "Длина": (convert_length, list(LENGTH_UNITS)),
 }
 
 
