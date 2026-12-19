@@ -5,9 +5,11 @@
 import sys
 
 from converter import __version__
+from converter.area import AREA_UNITS, convert_area
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
+    "Площадь": (convert_area, list(AREA_UNITS)),
 }
 
 
