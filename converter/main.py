@@ -8,12 +8,14 @@ from converter import __version__
 from converter.length import LENGTH_UNITS, convert_length
 from converter.mass import MASS_UNITS, convert_mass
 from converter.temperature import TEMPERATURE_UNITS, convert_temperature
+from converter.time_units import TIME_UNITS, convert_time
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
     "Длина": (convert_length, list(LENGTH_UNITS)),
     "Масса": (convert_mass, list(MASS_UNITS)),
     "Температура": (convert_temperature, TEMPERATURE_UNITS),
+    "Время": (convert_time, list(TIME_UNITS)),
 }
 
 
