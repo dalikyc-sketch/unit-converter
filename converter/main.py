@@ -5,9 +5,11 @@
 import sys
 
 from converter import __version__
+from converter.mass import MASS_UNITS, convert_mass
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
+    "Масса": (convert_mass, list(MASS_UNITS)),
 }
 
 
