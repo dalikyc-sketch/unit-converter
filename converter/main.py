@@ -5,9 +5,11 @@
 import sys
 
 from converter import __version__
+from converter.temperature import TEMPERATURE_UNITS, convert_temperature
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
+    "Температура": (convert_temperature, TEMPERATURE_UNITS),
 }
 
 
