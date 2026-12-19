@@ -9,6 +9,7 @@ from converter.length import LENGTH_UNITS, convert_length
 from converter.mass import MASS_UNITS, convert_mass
 from converter.temperature import TEMPERATURE_UNITS, convert_temperature
 from converter.time_units import TIME_UNITS, convert_time
+from converter.area import AREA_UNITS, convert_area
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
@@ -16,6 +17,7 @@ CATEGORIES = {
     "Масса": (convert_mass, list(MASS_UNITS)),
     "Температура": (convert_temperature, TEMPERATURE_UNITS),
     "Время": (convert_time, list(TIME_UNITS)),
+    "Площадь": (convert_area, list(AREA_UNITS)),
 }
 
 
