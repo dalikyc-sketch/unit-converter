@@ -5,9 +5,11 @@
 import sys
 
 from converter import __version__
+from converter.time_units import TIME_UNITS, convert_time
 
 # название категории: (функция перевода, список единиц)
 CATEGORIES = {
+    "Время": (convert_time, list(TIME_UNITS)),
 }
 
 
